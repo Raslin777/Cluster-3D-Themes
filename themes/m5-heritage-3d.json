@@ -1,0 +1,58 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "m5-heritage-3d",
+  "name": "M5 Heritage 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Authentic BMW F90 M5 open-bottom 3D liquid-chrome horseshoe dials, Eurostile font, hub needles, 3D ///M badge, Drivelogic bars, Fuel/Oil mini-needles, speed-red bridge, G-force pods & Yellow-to-Red RPM shift flash.",
+  "palette": {
+    "accent":  [1.00, 0.08, 0.10, 1.0],
+    "accent2": [0.22, 0.62, 0.98, 1.0],
+    "arcLo":   [0.62, 0.06, 0.08, 1.0],
+    "arcHi":   [1.00, 0.14, 0.12, 1.0],
+    "arcRed":  [1.00, 0.06, 0.08, 1.0],
+    "textHi":  [0.98, 0.99, 1.00, 1.0],
+    "textSub": [0.68, 0.72, 0.80, 1.0],
+    "bgBase":  [0.000, 0.000, 0.000, 1.0]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0,
+    "cy": 0.08,
+    "cz": 5.26,
+    "crx": -2.4,
+    "cry": 0,
+    "crz": 0,
+    "podTilt": 14,
+    "miniTilt": 22,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.94,
+    "bezelColor": [0.80, 0.84, 0.90, 1.0],
+    "bowlColor":  [0.003, 0.004, 0.006, 1.0],
+    "needleColor": [1.00, 0.10, 0.10, 1.0],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 5000
+  },
+  "features": {
+    "style": "m5-horseshoe",
+    "font": "m5",
+    "needleStyle": "m5-hub",
+    "drivelogic": "right",
+    "road": true,
+    "roadStyle": "oem-bridge",
+    "roadSpeedRed": true,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true,
+    "shiftBar": false,
+    "miniPods": true,
+    "miniNeedles": true,
+    "centerBridge": false,
+    "mEmblem": true,
+    "bottomConsole": true,
+    "gforceAlways": false,
+    "activeNumeralHalo": true
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "m-motorsport-3d",
+  "name": "M Motorsport 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "BMW M-inspired liquid-chrome 3D twin pods tilted 15 degrees inward, glowing crimson needles, 11-LED shift visor, and obsidian perspective road.",
+  "palette": {
+    "accent": [
+      0.95,
+      0.14,
+      0.16,
+      1.0
+    ],
+    "accent2": [
+      0.16,
+      0.56,
+      1.0,
+      1.0
+    ],
+    "arcLo": [
+      0.24,
+      0.68,
+      1.0,
+      1.0
+    ],
+    "arcHi": [
+      0.95,
+      0.97,
+      1.0,
+      1.0
+    ],
+    "arcRed": [
+      1.0,
+      0.14,
+      0.14,
+      1.0
+    ],
+    "textHi": [
+      0.97,
+      0.98,
+      1.0,
+      1.0
+    ],
+    "textSub": [
+      0.62,
+      0.7,
+      0.82,
+      1.0
+    ],
+    "bgBase": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0.0,
+    "cy": 0.14,
+    "cz": 5.2,
+    "crx": -3.5,
+    "cry": 0.0,
+    "crz": 0.0,
+    "podTilt": 15,
+    "miniTilt": 24,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.88,
+    "bezelColor": [
+      0.62,
+      0.66,
+      0.74,
+      1.0
+    ],
+    "bowlColor": [
+      0.004,
+      0.004,
+      0.006,
+      1.0
+    ],
+    "needleColor": [
+      0.98,
+      0.14,
+      0.12,
+      1.0
+    ],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4600
+  },
+  "features": {
+    "road": true,
+    "shiftBar": true,
+    "miniPods": true,
+    "centerBridge": true
+  }
+}

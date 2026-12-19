@@ -1,0 +1,59 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "bmw-vision-3d",
+  "name": "BMW Vision Neue-M 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Flagship multi-layer 3D BMW Twin-Wing cockpit with 512x512 PBR carbon/brushed-platinum textures, studio BMW Roundel & ///M emblems, sapphire glass & optical bloom layers, transforming live across ECO PRO, COMFORT, and SPORT/M TRACK.",
+  "palette": {
+    "accent":  [1.00, 0.54, 0.12, 1.0],
+    "accent2": [0.90, 0.76, 0.54, 1.0],
+    "arcLo":   [0.66, 0.28, 0.05, 1.0],
+    "arcHi":   [1.00, 0.62, 0.16, 1.0],
+    "arcRed":  [1.00, 0.12, 0.12, 1.0],
+    "textHi":  [0.98, 0.99, 1.00, 1.0],
+    "textSub": [0.74, 0.78, 0.86, 1.0],
+    "bgBase":  [0.000, 0.000, 0.000, 1.0]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0,
+    "cy": 0.08,
+    "cz": 5.24,
+    "crx": -2.6,
+    "cry": 0,
+    "crz": 0,
+    "podTilt": 16,
+    "miniTilt": 24,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.94,
+    "bezelColor": [0.84, 0.86, 0.92, 1.0],
+    "bowlColor":  [0.004, 0.005, 0.008, 1.0],
+    "needleColor": [1.00, 0.52, 0.10, 1.0],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "style": "bmw-vision",
+    "font": "m5",
+    "needleStyle": "floating-laser",
+    "drivelogic": "right",
+    "road": true,
+    "roadStyle": "cyber-curving",
+    "roadSpeedRed": true,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true,
+    "shiftBar": true,
+    "miniPods": true,
+    "miniNeedles": false,
+    "centerBridge": false,
+    "mEmblem": true,
+    "bottomConsole": true,
+    "gforceAlways": false,
+    "activeNumeralHalo": true,
+    "adaptiveModes": true
+  }
+}

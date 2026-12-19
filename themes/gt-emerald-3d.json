@@ -1,0 +1,100 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "gt-emerald-3d",
+  "name": "GT Emerald 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Grand-touring satin champagne-titanium 3D pods, emerald telemetry rings, golden-amber needle tips, and clean highway deck.",
+  "palette": {
+    "accent": [
+      0.12,
+      0.88,
+      0.52,
+      1.0
+    ],
+    "accent2": [
+      0.92,
+      0.74,
+      0.28,
+      1.0
+    ],
+    "arcLo": [
+      0.08,
+      0.76,
+      0.46,
+      1.0
+    ],
+    "arcHi": [
+      0.92,
+      0.84,
+      0.48,
+      1.0
+    ],
+    "arcRed": [
+      1.0,
+      0.18,
+      0.16,
+      1.0
+    ],
+    "textHi": [
+      0.96,
+      0.99,
+      0.96,
+      1.0
+    ],
+    "textSub": [
+      0.62,
+      0.78,
+      0.7,
+      1.0
+    ],
+    "bgBase": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0.0,
+    "cy": 0.14,
+    "cz": 5.22,
+    "crx": -3.2,
+    "cry": 0.0,
+    "crz": 0.0,
+    "podTilt": 14,
+    "miniTilt": 22,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.86,
+    "bezelColor": [
+      0.64,
+      0.62,
+      0.56,
+      1.0
+    ],
+    "bowlColor": [
+      0.004,
+      0.004,
+      0.006,
+      1.0
+    ],
+    "needleColor": [
+      0.96,
+      0.76,
+      0.22,
+      1.0
+    ],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "road": true,
+    "shiftBar": true,
+    "miniPods": true,
+    "centerBridge": true
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "bmw-hyperion-3d",
+  "name": "BMW Monolith Hyperion 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Radical zero-dial futuristic 3D BMW hypercar/fighter-jet cockpit: full-width panoramic 3D 48-blade turbine RPM canopy, center hero speed monolith, live G-banking 3D sculpted BMW coupe hologram, 26-deg canted glass HUD telemetry wings, transforming live across ECO PRO, COMFORT, and SPORT+.",
+  "palette": {
+    "accent":  [1.00, 0.08, 0.11, 1.0],
+    "accent2": [0.16, 0.58, 1.00, 1.0],
+    "arcLo":   [0.12, 0.58, 1.00, 1.0],
+    "arcHi":   [1.00, 0.14, 0.12, 1.0],
+    "arcRed":  [1.00, 0.04, 0.06, 1.0],
+    "textHi":  [0.98, 0.99, 1.00, 1.0],
+    "textSub": [0.74, 0.78, 0.86, 1.0],
+    "bgBase":  [0.000, 0.000, 0.000, 1.0]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0,
+    "cy": 0.08,
+    "cz": 5.20,
+    "crx": -2.0,
+    "cry": 0,
+    "crz": 0,
+    "podTilt": 26,
+    "miniTilt": 26,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.94,
+    "bezelColor": [0.84, 0.88, 0.94, 1.0],
+    "bowlColor":  [0.004, 0.005, 0.008, 1.0],
+    "needleColor": [1.00, 0.10, 0.12, 1.0],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "style": "bmw-hyperion",
+    "font": "m5",
+    "needleStyle": "floating-laser",
+    "drivelogic": "none",
+    "road": true,
+    "roadStyle": "cyber-curving",
+    "roadSpeedRed": true,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true,
+    "shiftBar": false,
+    "miniPods": false,
+    "miniNeedles": false,
+    "centerBridge": false,
+    "mEmblem": true,
+    "bottomConsole": true,
+    "gforceAlways": true,
+    "activeNumeralHalo": false,
+    "adaptiveModes": true
+  }
+}

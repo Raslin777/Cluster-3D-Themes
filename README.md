@@ -1,0 +1,45 @@
+# Cluster 3D Themes (`cluster3d-catalog-v1`)
+
+Official theme repository for **Cluster 3D** on BMW iDrive 7 (MGU).
+
+Anyone can create their own GitHub repository in this format and add `owner/repo` directly inside the **Cluster 3D** app (on the car's **Repos** tab or in the **PC 3D Tester**)!
+
+## Connect on iDrive
+
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.12.1 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.12.1). Online access uses mgu-uplink. The built-in themes also work offline.
+
+1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
+2. In **Themes**, use **Next Page** to find the amber online cards. **INSTALL** downloads a theme and applies it.
+3. To remove a download, return to the first page, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
+
+[View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Alpine GT 3D
+
+![Alpine GT 3D with high beams on a left bend](previews/alpine-gt-3d.png)
+
+Alpine GT 2.4.0 requires Cluster 3D 0.11.0 or later. Indexed bodywork and terrain keep the scene at one mesh with 15 parts, 59,479 vertices and 74,216 triangles. The renderer shades projector lenses, machined alloy wheels, drifting clouds, snow and sunset reflections in existing passes. It pairs a compact titanium tachometer with a 2020 BMW 750i and a blue-and-white gauge roundel. Rolling fog drifts through the valleys and scatters light from each headlamp. Road markings, trees and mountains move with vehicle speed. The 750i wears an M plate. In Park at zero speed the view orbits once every 24 seconds. Four doors, the trunk and the hood animate independently from BMW contact switches. Side windows, roof slide and tilt and mirror folds follow optional BMW readings. A lock signal can also fold the mirrors while parked. Cabin lighting follows reported hue, preset and brightness. Set `materials.ambientSlots` to twelve hex colors, using `#RRGGBB/#RRGGBB` for separate main and contour colors. Preset colors, signal scaling and numeric lock codes are estimates until verified on the vehicle. The driver sits on the left. The driving camera follows the road at both axles. Each wheel rolls with distance, the front pair steer into curves and the suspension responds to acceleration and braking. Steering bends the pass with lateral G as a fallback. Low and high beams follow vehicle lighting status and sweep across the road and trees with steering. Without lighting data the clock controls low beams. Turn signals and hazards follow BMW indicator status with locally timed flashes. Brake lights follow lamp status with deceleration as a fallback. Wiper activity brings rain, spray and wet-road reflections. Lighting follows the cluster clock with dawn at 06:00 and dusk at 18:00. The shift cue defaults to 6,000 rpm. The BC stalk cycles through Performance, Vitals, Trip & Fuel and G-Force. The engraved scale is fixed at 8,000 rpm. Use `materials.redlineRpm` and `materials.shiftStartRpm` to adjust the shift cues.
+
+## Repository Layout
+
+```text
+catalog.json              # Generated manifest listing all themes + SHA-256 hashes
+themes/
+  alpine-gt-3d.json       # Alpine GT 3D (single chronograph, alpine pass and adaptive lighting)
+  cyber-crimson-3d.json   # Cyber Crimson 3D (OLED black, speed-red road, G-reactive pods, RPM shift flash)
+  m-motorsport-3d.json    # M Motorsport 3D (OLED black, machined titanium pods, crimson accents)
+  cyber-cyan-3d.json      # Cyber Cyan 3D (OLED black, dynamic G-force pods & camera)
+  corsa-red-3d.json       # Corsa Red 3D (OLED black, deep 22-degree tilted track pods)
+  gt-emerald-3d.json      # GT Emerald 3D (OLED black, champagne-titanium + racing green)
+tools/
+  build_catalog.py        # Validates themes/*.json and regenerates catalog.json
+```
+
+## Creating & Publishing Your Own Theme Repo
+
+1. Fork this repository (or create any public GitHub repo with `catalog.json` + `themes/*.json`).
+2. Add or edit a `.json` file under `themes/` following `cluster3d-theme-v1` (palette, 3D camera angles, bezel/bowl/needle materials, redline, and feature toggles).
+3. Test it locally on your PC using `Cluster-3D/tools/pc_tester.py`!
+4. Run `python tools/build_catalog.py` to validate every theme and regenerate `catalog.json` with fresh SHA-256 hashes.
+5. Push to GitHub (`main` or `master` — Cluster 3D fetches `/HEAD/catalog.json`).
+6. In **Cluster 3D** on your car (or PC Tester), open the **Repos** tab and add `your-username/your-repo-name`.

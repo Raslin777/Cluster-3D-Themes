@@ -1,0 +1,103 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "cyber-crimson-3d",
+  "name": "Cyber Crimson 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "True OLED-black Cyber 3D crimson cockpit: road shifts red with speed, MPH & RPM pods move dynamically with lat/long G, and the entire RPM gauge flashes as the shift light.",
+  "palette": {
+    "accent": [
+      1.0,
+      0.09,
+      0.12,
+      1.0
+    ],
+    "accent2": [
+      0.78,
+      0.12,
+      0.18,
+      1.0
+    ],
+    "arcLo": [
+      0.65,
+      0.08,
+      0.14,
+      1.0
+    ],
+    "arcHi": [
+      1.0,
+      0.16,
+      0.14,
+      1.0
+    ],
+    "arcRed": [
+      1.0,
+      0.06,
+      0.08,
+      1.0
+    ],
+    "textHi": [
+      0.98,
+      0.96,
+      0.97,
+      1.0
+    ],
+    "textSub": [
+      0.76,
+      0.56,
+      0.6,
+      1.0
+    ],
+    "bgBase": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0.0,
+    "cy": 0.12,
+    "cz": 5.2,
+    "crx": -3.2,
+    "cry": 0.0,
+    "crz": 0.0,
+    "podTilt": 17,
+    "miniTilt": 24,
+    "dynamic": true
+  },
+  "materials": {
+    "bezelMetallic": 0.9,
+    "bezelColor": [
+      0.52,
+      0.5,
+      0.55,
+      1.0
+    ],
+    "bowlColor": [
+      0.004,
+      0.004,
+      0.006,
+      1.0
+    ],
+    "needleColor": [
+      1.0,
+      0.1,
+      0.12,
+      1.0
+    ],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "road": true,
+    "roadSpeedRed": true,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true,
+    "shiftBar": false,
+    "miniPods": true,
+    "centerBridge": false
+  }
+}

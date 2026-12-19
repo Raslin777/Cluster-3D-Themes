@@ -1,0 +1,58 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "m5-cyber-motorsport-3d",
+  "name": "M5 Cyber Motorsport 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Deeper 19-degree smoked-titanium M5 3D horseshoe dials, hollow OLED inner arches with floating watchmaker laser needles, symmetric Drivelogic bars, cyber speed-ribbed highway, and Yellow PREP -> Red SHIFT RPM flash.",
+  "palette": {
+    "accent":  [1.00, 0.09, 0.12, 1.0],
+    "accent2": [0.76, 0.14, 0.18, 1.0],
+    "arcLo":   [0.64, 0.07, 0.10, 1.0],
+    "arcHi":   [1.00, 0.16, 0.14, 1.0],
+    "arcRed":  [1.00, 0.05, 0.07, 1.0],
+    "textHi":  [0.98, 0.99, 1.00, 1.0],
+    "textSub": [0.72, 0.75, 0.82, 1.0],
+    "bgBase":  [0.000, 0.000, 0.000, 1.0]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0,
+    "cy": 0.08,
+    "cz": 5.20,
+    "crx": -2.8,
+    "cry": 0,
+    "crz": 0,
+    "podTilt": 19,
+    "miniTilt": 26,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.90,
+    "bezelColor": [0.64, 0.66, 0.72, 1.0],
+    "bowlColor":  [0.003, 0.004, 0.006, 1.0],
+    "needleColor": [1.00, 0.10, 0.12, 1.0],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "style": "m5-horseshoe",
+    "font": "m5",
+    "needleStyle": "floating-laser",
+    "drivelogic": "symmetric",
+    "road": true,
+    "roadStyle": "cyber-ribbed",
+    "roadSpeedRed": true,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true,
+    "shiftBar": false,
+    "miniPods": true,
+    "miniNeedles": true,
+    "centerBridge": false,
+    "mEmblem": true,
+    "bottomConsole": true,
+    "gforceAlways": false,
+    "activeNumeralHalo": true
+  }
+}

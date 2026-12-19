@@ -1,0 +1,102 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "corsa-red-3d",
+  "name": "Corsa Red 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Track-focused deep 22-degree tilted 3D pods, smoked gunmetal bezels, blazing amber-to-crimson sweep arcs, and aggressive high-contrast shift cues.",
+  "palette": {
+    "accent": [
+      1.0,
+      0.24,
+      0.08,
+      1.0
+    ],
+    "accent2": [
+      1.0,
+      0.58,
+      0.08,
+      1.0
+    ],
+    "arcLo": [
+      1.0,
+      0.62,
+      0.1,
+      1.0
+    ],
+    "arcHi": [
+      1.0,
+      0.26,
+      0.1,
+      1.0
+    ],
+    "arcRed": [
+      1.0,
+      0.08,
+      0.08,
+      1.0
+    ],
+    "textHi": [
+      1.0,
+      0.97,
+      0.94,
+      1.0
+    ],
+    "textSub": [
+      0.88,
+      0.68,
+      0.58,
+      1.0
+    ],
+    "bgBase": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "camera": {
+    "fov": 29,
+    "cx": 0.0,
+    "cy": 0.1,
+    "cz": 5.05,
+    "crx": -2.6,
+    "cry": 0.0,
+    "crz": 0.0,
+    "podTilt": 22,
+    "miniTilt": 28,
+    "dynamic": false
+  },
+  "materials": {
+    "bezelMetallic": 0.78,
+    "bezelColor": [
+      0.48,
+      0.44,
+      0.46,
+      1.0
+    ],
+    "bowlColor": [
+      0.004,
+      0.004,
+      0.006,
+      1.0
+    ],
+    "needleColor": [
+      1.0,
+      0.22,
+      0.06,
+      1.0
+    ],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4800
+  },
+  "features": {
+    "road": true,
+    "shiftBar": true,
+    "miniPods": true,
+    "centerBridge": true,
+    "roadSpeedRed": true,
+    "rpmGaugeShiftFlash": true
+  }
+}

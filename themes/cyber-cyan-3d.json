@@ -1,0 +1,102 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "cyber-cyan-3d",
+  "name": "Cyber Cyan 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Futuristic holographic cyan cockpit with live G-force dynamic camera banking, brushed titanium bezels, and electric blue road rails.",
+  "palette": {
+    "accent": [
+      0.06,
+      0.88,
+      0.96,
+      1.0
+    ],
+    "accent2": [
+      0.18,
+      0.42,
+      0.98,
+      1.0
+    ],
+    "arcLo": [
+      0.05,
+      0.78,
+      0.96,
+      1.0
+    ],
+    "arcHi": [
+      0.62,
+      0.98,
+      1.0,
+      1.0
+    ],
+    "arcRed": [
+      1.0,
+      0.2,
+      0.24,
+      1.0
+    ],
+    "textHi": [
+      0.94,
+      0.99,
+      1.0,
+      1.0
+    ],
+    "textSub": [
+      0.54,
+      0.78,
+      0.88,
+      1.0
+    ],
+    "bgBase": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  },
+  "camera": {
+    "fov": 28,
+    "cx": 0.0,
+    "cy": 0.14,
+    "cz": 5.22,
+    "crx": -3.6,
+    "cry": 0.0,
+    "crz": 0.0,
+    "podTilt": 16,
+    "miniTilt": 24,
+    "dynamic": true
+  },
+  "materials": {
+    "bezelMetallic": 0.92,
+    "bezelColor": [
+      0.54,
+      0.64,
+      0.72,
+      1.0
+    ],
+    "bowlColor": [
+      0.004,
+      0.004,
+      0.006,
+      1.0
+    ],
+    "needleColor": [
+      0.12,
+      0.92,
+      1.0,
+      1.0
+    ],
+    "redlineRpm": 6500,
+    "maxRpm": 8000,
+    "shiftStartRpm": 4500
+  },
+  "features": {
+    "road": true,
+    "shiftBar": false,
+    "miniPods": true,
+    "centerBridge": false,
+    "podDynamicG": true,
+    "rpmGaugeShiftFlash": true
+  }
+}
