@@ -50,7 +50,7 @@ def main():
     catalog = {
         'schema': 'cluster3d-catalog-v1',
         'name': 'Cluster 3D Official Themes',
-        'description': 'Community-extensible 3D instrument cluster themes for BMW iDrive 7 Cluster 3D.',
+        'description': 'BMW iDrive 7 themes. Update Cluster 3D to 0.13.4 or later for the gauge rendering and scrolling fixes.',
         'themes': entries,
     }
     CATALOG_FILE.write_text(json.dumps(catalog, indent=2) + '\n', encoding='utf-8', newline='\n')

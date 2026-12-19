@@ -19,7 +19,9 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.13.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.13.0). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.13.4 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.13.4). Online access uses mgu-uplink. The built-in themes also work offline.
+
+Update the app to 0.13.4 for the corrected gauge shaders. All eleven themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
