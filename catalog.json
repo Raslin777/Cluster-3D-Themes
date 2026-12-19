@@ -11,7 +11,10 @@
       "description": "Graphite 2020 BMW 750i with twin projector lamps, machined alloys, working panels and ambient lighting. Alpine light, rain and fog. Four BC views and a 6,000 rpm shift cue. Requires Cluster 3D 0.11.0 or later.",
       "file": "themes/alpine-gt-3d.json",
       "bytes": 1580,
-      "sha256": "7460600320c8ac49d075ac4e73b6745f6289867d2e2d8c1f42cdcf5fea8ef554"
+      "sha256": "7460600320c8ac49d075ac4e73b6745f6289867d2e2d8c1f42cdcf5fea8ef554",
+      "preview": "previews/alpine-gt-3d.png",
+      "previewSha256": "c0e0d83ed4b6afbf5e8449d9c16a4bbd82b2fd4eb40bc2a372b19fabca584cb4",
+      "previewBytes": 1526648
     },
     {
       "id": "bmw-hyperion-3d",
@@ -21,7 +24,10 @@
       "description": "Radical zero-dial futuristic 3D BMW hypercar/fighter-jet cockpit: full-width panoramic 3D 48-blade turbine RPM canopy, center hero speed monolith, live G-banking 3D sculpted BMW coupe hologram, 26-deg canted glass HUD telemetry wings, transforming live across ECO PRO, COMFORT, and SPORT+.",
       "file": "themes/bmw-hyperion-3d.json",
       "bytes": 1735,
-      "sha256": "67a0848fc212a5dd20b9fc85657fc2b1af5a9ab2d02bdca2f584c60884275847"
+      "sha256": "67a0848fc212a5dd20b9fc85657fc2b1af5a9ab2d02bdca2f584c60884275847",
+      "preview": "previews/bmw-hyperion-3d.png",
+      "previewSha256": "3ec7f4df16d543acd6eb1b0dfc1b8d86a6748037d0125df32b34dcddebf3b6f0",
+      "previewBytes": 705819
     },
     {
       "id": "bmw-vision-3d",
@@ -31,7 +37,10 @@
       "description": "Flagship multi-layer 3D BMW Twin-Wing cockpit with 512x512 PBR carbon/brushed-platinum textures, studio BMW Roundel & ///M emblems, sapphire glass & optical bloom layers, transforming live across ECO PRO, COMFORT, and SPORT/M TRACK.",
       "file": "themes/bmw-vision-3d.json",
       "bytes": 1669,
-      "sha256": "d92e1920f27504ff170db17d678f8a1b97d21754077b0902d76b396938b4eb2b"
+      "sha256": "d92e1920f27504ff170db17d678f8a1b97d21754077b0902d76b396938b4eb2b",
+      "preview": "previews/bmw-vision-3d.png",
+      "previewSha256": "e86e1685d037a54af2862ad1ea260376b1d8adadd2df7827b5a309e4b245610a",
+      "previewBytes": 888203
     },
     {
       "id": "corsa-red-3d",
@@ -41,7 +50,10 @@
       "description": "Track-focused deep 22-degree tilted 3D pods, smoked gunmetal bezels, blazing amber-to-crimson sweep arcs, and aggressive high-contrast shift cues.",
       "file": "themes/corsa-red-3d.json",
       "bytes": 1557,
-      "sha256": "18c15dfe34dbf55d7f30241968dfe2efe8a20e84de758eb1a43557a8450f406e"
+      "sha256": "18c15dfe34dbf55d7f30241968dfe2efe8a20e84de758eb1a43557a8450f406e",
+      "preview": "previews/corsa-red-3d.png",
+      "previewSha256": "3299148f53848cc5d40767640d4a5caa70294470fd2b94d52b07f96ae8645591",
+      "previewBytes": 511449
     },
     {
       "id": "cyber-crimson-3d",
@@ -51,7 +63,10 @@
       "description": "True OLED-black Cyber 3D crimson cockpit: road shifts red with speed, MPH & RPM pods move dynamically with lat/long G, and the entire RPM gauge flashes as the shift light.",
       "file": "themes/cyber-crimson-3d.json",
       "bytes": 1617,
-      "sha256": "8648b7271d262c2ec438459062627afa99e147d20a4ead2367b9453d89e2ac38"
+      "sha256": "8648b7271d262c2ec438459062627afa99e147d20a4ead2367b9453d89e2ac38",
+      "preview": "previews/cyber-crimson-3d.png",
+      "previewSha256": "577faec9076dbe0a1887e51ae3113355d7d0532c051106ef0d074c74a7d92fae",
+      "previewBytes": 508171
     },
     {
       "id": "cyber-cyan-3d",
@@ -61,7 +76,10 @@
       "description": "Futuristic holographic cyan cockpit with live G-force dynamic camera banking, brushed titanium bezels, and electric blue road rails.",
       "file": "themes/cyber-cyan-3d.json",
       "bytes": 1550,
-      "sha256": "13e552a56fd45978c5fbc53735b3187fa4d8bf66de99a2c36531651aeee121c3"
+      "sha256": "13e552a56fd45978c5fbc53735b3187fa4d8bf66de99a2c36531651aeee121c3",
+      "preview": "previews/cyber-cyan-3d.png",
+      "previewSha256": "c19b5bf1d65cbaf6e22a023315bc751921d33eefbaaf405f9dc90a8e6d163c6f",
+      "previewBytes": 541304
     },
     {
       "id": "gt-emerald-3d",
@@ -71,7 +89,10 @@
       "description": "Grand-touring satin champagne-titanium 3D pods, emerald telemetry rings, golden-amber needle tips, and clean highway deck.",
       "file": "themes/gt-emerald-3d.json",
       "bytes": 1485,
-      "sha256": "f82b7fd3fde50f238d999686a2cf9e7f0b8c158371352e9cd669cc0e3419d575"
+      "sha256": "f82b7fd3fde50f238d999686a2cf9e7f0b8c158371352e9cd669cc0e3419d575",
+      "preview": "previews/gt-emerald-3d.png",
+      "previewSha256": "010e87ab4013591ddd4c7025ae781d1ea8613980843af17da9ee33df1caccfc3",
+      "previewBytes": 526704
     },
     {
       "id": "m-motorsport-3d",
@@ -81,7 +102,10 @@
       "description": "BMW M-inspired liquid-chrome 3D twin pods tilted 15 degrees inward, glowing crimson needles, 11-LED shift visor, and obsidian perspective road.",
       "file": "themes/m-motorsport-3d.json",
       "bytes": 1505,
-      "sha256": "cbc625dfef2d6b2a30733f14281e35c132c7f72e1e920a319506666e002b34fc"
+      "sha256": "cbc625dfef2d6b2a30733f14281e35c132c7f72e1e920a319506666e002b34fc",
+      "preview": "previews/m-motorsport-3d.png",
+      "previewSha256": "08eee04d57f7a94f6a280b32610c114b4cc3bb30d8ba87e4b14ed55ed20fc2bf",
+      "previewBytes": 535183
     },
     {
       "id": "m5-cyber-motorsport-3d",
@@ -91,7 +115,10 @@
       "description": "Deeper 19-degree smoked-titanium M5 3D horseshoe dials, hollow OLED inner arches with floating watchmaker laser needles, symmetric Drivelogic bars, cyber speed-ribbed highway, and Yellow PREP -> Red SHIFT RPM flash.",
       "file": "themes/m5-cyber-motorsport-3d.json",
       "bytes": 1641,
-      "sha256": "b2b087c4cb728b0f4d9702676278148e164b7b0aee2a19e53bc9b78bba2ccc32"
+      "sha256": "b2b087c4cb728b0f4d9702676278148e164b7b0aee2a19e53bc9b78bba2ccc32",
+      "preview": "previews/m5-cyber-motorsport-3d.png",
+      "previewSha256": "e569a34ed6cca72dc465213bc98d4e5b45ecaa034aad47742b6e34253203c910",
+      "previewBytes": 492585
     },
     {
       "id": "m5-heritage-3d",
@@ -101,7 +128,10 @@
       "description": "Authentic BMW F90 M5 open-bottom 3D liquid-chrome horseshoe dials, Eurostile font, hub needles, 3D ///M badge, Drivelogic bars, Fuel/Oil mini-needles, speed-red bridge, G-force pods & Yellow-to-Red RPM shift flash.",
       "file": "themes/m5-heritage-3d.json",
       "bytes": 1610,
-      "sha256": "86427e8d1105a67a13485a358f105d3ede0f57417bbcebbd912fbf5f20ce5d1a"
+      "sha256": "86427e8d1105a67a13485a358f105d3ede0f57417bbcebbd912fbf5f20ce5d1a",
+      "preview": "previews/m5-heritage-3d.png",
+      "previewSha256": "b09baad3564dfe9843038d6af6da346a7c63d78edcdb940d691c0672e71e7f34",
+      "previewBytes": 512602
     },
     {
       "id": "m5-track-redline-3d",
@@ -111,7 +141,10 @@
       "description": "Track-focused M5 3D horseshoe cockpit with always-on holographic 3D G-Force reticle above gear, curving molten-red speed highway, live Lat/Long G-shifting pods, and blazing Yellow -> Red RPM shift strobe.",
       "file": "themes/m5-track-redline-3d.json",
       "bytes": 1620,
-      "sha256": "0cd9ae48335af402c320dfb3d7445f51907445ee177c816bc08122622681206f"
+      "sha256": "0cd9ae48335af402c320dfb3d7445f51907445ee177c816bc08122622681206f",
+      "preview": "previews/m5-track-redline-3d.png",
+      "previewSha256": "99a7d40bee0dcb775075f5faaf2d6de2195b174076d249c6a5e86f7f483d7767",
+      "previewBytes": 522647
     }
   ]
 }

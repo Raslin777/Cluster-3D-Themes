@@ -38,6 +38,15 @@ def main():
             'sha256': sha,
         })
 
+        preview = ROOT / 'previews' / (p.stem + '.png')
+        if preview.is_file():
+            image = preview.read_bytes()
+            if not image.startswith(b'\x89PNG\r\n\x1a\n'):
+                raise ValueError(f'{preview.name}: invalid PNG')
+            entries[-1].update(preview='previews/' + preview.name,
+                               previewSha256=hashlib.sha256(image).hexdigest(),
+                               previewBytes=len(image))
+
     catalog = {
         'schema': 'cluster3d-catalog-v1',
         'name': 'Cluster 3D Official Themes',

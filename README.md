@@ -4,19 +4,30 @@ Official theme repository for **Cluster 3D** on BMW iDrive 7 (MGU).
 
 Anyone can create their own GitHub repository in this format and add `owner/repo` directly inside the **Cluster 3D** app (on the car's **Repos** tab or in the **PC 3D Tester**)!
 
+## Theme gallery
+
+Select a preview for the full 1920 × 646 image. These simulator renders use the same speed, RPM and lighting time to make the designs easy to compare.
+
+**Alpine GT 3D**<br>[![Alpine GT 3D](previews/alpine-gt-3d.png)](previews/alpine-gt-3d.png)
+
+| **BMW Monolith Hyperion 3D**<br>[![BMW Monolith Hyperion 3D](previews/bmw-hyperion-3d.png)](previews/bmw-hyperion-3d.png) | **BMW Vision Neue-M 3D**<br>[![BMW Vision Neue-M 3D](previews/bmw-vision-3d.png)](previews/bmw-vision-3d.png) |
+|:---:|:---:|
+| **Corsa Red 3D**<br>[![Corsa Red 3D](previews/corsa-red-3d.png)](previews/corsa-red-3d.png) | **Cyber Crimson 3D**<br>[![Cyber Crimson 3D](previews/cyber-crimson-3d.png)](previews/cyber-crimson-3d.png) |
+| **Cyber Cyan 3D**<br>[![Cyber Cyan 3D](previews/cyber-cyan-3d.png)](previews/cyber-cyan-3d.png) | **GT Emerald 3D**<br>[![GT Emerald 3D](previews/gt-emerald-3d.png)](previews/gt-emerald-3d.png) |
+| **M Motorsport 3D**<br>[![M Motorsport 3D](previews/m-motorsport-3d.png)](previews/m-motorsport-3d.png) | **M5 Cyber Motorsport 3D**<br>[![M5 Cyber Motorsport 3D](previews/m5-cyber-motorsport-3d.png)](previews/m5-cyber-motorsport-3d.png) |
+| **M5 Heritage 3D**<br>[![M5 Heritage 3D](previews/m5-heritage-3d.png)](previews/m5-heritage-3d.png) | **M5 Track Redline 3D**<br>[![M5 Track Redline 3D](previews/m5-track-redline-3d.png)](previews/m5-track-redline-3d.png) |
+
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.12.1 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.12.1). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.13.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.13.0). Online access uses mgu-uplink. The built-in themes also work offline.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
-2. In **Themes**, use **Next Page** to find the amber online cards. **INSTALL** downloads a theme and applies it.
-3. To remove a download, return to the first page, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
+2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
+3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
 
 ## Alpine GT 3D
-
-![Alpine GT 3D with high beams on a left bend](previews/alpine-gt-3d.png)
 
 Alpine GT 2.4.0 requires Cluster 3D 0.11.0 or later. Indexed bodywork and terrain keep the scene at one mesh with 15 parts, 59,479 vertices and 74,216 triangles. The renderer shades projector lenses, machined alloy wheels, drifting clouds, snow and sunset reflections in existing passes. It pairs a compact titanium tachometer with a 2020 BMW 750i and a blue-and-white gauge roundel. Rolling fog drifts through the valleys and scatters light from each headlamp. Road markings, trees and mountains move with vehicle speed. The 750i wears an M plate. In Park at zero speed the view orbits once every 24 seconds. Four doors, the trunk and the hood animate independently from BMW contact switches. Side windows, roof slide and tilt and mirror folds follow optional BMW readings. A lock signal can also fold the mirrors while parked. Cabin lighting follows reported hue, preset and brightness. Set `materials.ambientSlots` to twelve hex colors, using `#RRGGBB/#RRGGBB` for separate main and contour colors. Preset colors, signal scaling and numeric lock codes are estimates until verified on the vehicle. The driver sits on the left. The driving camera follows the road at both axles. Each wheel rolls with distance, the front pair steer into curves and the suspension responds to acceleration and braking. Steering bends the pass with lateral G as a fallback. Low and high beams follow vehicle lighting status and sweep across the road and trees with steering. Without lighting data the clock controls low beams. Turn signals and hazards follow BMW indicator status with locally timed flashes. Brake lights follow lamp status with deceleration as a fallback. Wiper activity brings rain, spray and wet-road reflections. Lighting follows the cluster clock with dawn at 06:00 and dusk at 18:00. The shift cue defaults to 6,000 rpm. The BC stalk cycles through Performance, Vitals, Trip & Fuel and G-Force. The engraved scale is fixed at 8,000 rpm. Use `materials.redlineRpm` and `materials.shiftStartRpm` to adjust the shift cues.
 
@@ -40,6 +51,6 @@ tools/
 1. Fork this repository (or create any public GitHub repo with `catalog.json` + `themes/*.json`).
 2. Add or edit a `.json` file under `themes/` following `cluster3d-theme-v1` (palette, 3D camera angles, bezel/bowl/needle materials, redline, and feature toggles).
 3. Test it locally on your PC using `Cluster-3D/tools/pc_tester.py`!
-4. Run `python tools/build_catalog.py` to validate every theme and regenerate `catalog.json` with fresh SHA-256 hashes.
+4. Put matching PNGs in `previews/<theme-id>.png`. Run `python tools/build_catalog.py` to validate every theme and regenerate `catalog.json` with fresh SHA-256 hashes.
 5. Push to GitHub (`main` or `master` — Cluster 3D fetches `/HEAD/catalog.json`).
 6. In **Cluster 3D** on your car (or PC Tester), open the **Repos** tab and add `your-username/your-repo-name`.
