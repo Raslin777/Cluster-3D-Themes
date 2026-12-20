@@ -1,20 +1,20 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Update Cluster 3D to 0.13.5 or later for the 16-part mesh limit fix and iDrive scrolling.",
+  "description": "BMW iDrive 7 themes. Update Cluster 3D to 0.13.8 or later for the new Alpine GT bodywork and previews.",
   "themes": [
     {
       "id": "alpine-gt-3d",
       "name": "Alpine GT 3D",
       "author": "Cluster-3D",
-      "version": "2.4.0",
-      "description": "Graphite 2020 BMW 750i with twin projector lamps, machined alloys, working panels and ambient lighting. Alpine light, rain and fog. Four BC views and a 6,000 rpm shift cue. Requires Cluster 3D 0.11.0 or later.",
+      "version": "2.4.1",
+      "description": "Graphite sedan with an M plate and ambient lighting. Explore an alpine pass in rain and fog. Four BC views and a 6,000 rpm shift cue. Use Cluster 3D 0.13.8 or later.",
       "file": "themes/alpine-gt-3d.json",
-      "bytes": 1580,
-      "sha256": "7460600320c8ac49d075ac4e73b6745f6289867d2e2d8c1f42cdcf5fea8ef554",
+      "bytes": 1536,
+      "sha256": "d96ed6b92a3087b8bb88dbfc3401229f897f66fbf0defe91235baf0c99419f22",
       "preview": "previews/alpine-gt-3d.png",
-      "previewSha256": "c0e0d83ed4b6afbf5e8449d9c16a4bbd82b2fd4eb40bc2a372b19fabca584cb4",
-      "previewBytes": 1526648
+      "previewSha256": "a943e107d22f7763080a7077936ca215f2e422f00db3f0e8c9c0f80ba03d11d2",
+      "previewBytes": 1528639
     },
     {
       "id": "bmw-hyperion-3d",
