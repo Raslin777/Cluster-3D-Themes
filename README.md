@@ -8,6 +8,8 @@ Anyone can create their own GitHub repository in this format and add `owner/repo
 
 Select a preview for the full 1920 × 646 image. These simulator renders use the same speed, RPM and lighting time to make the designs easy to compare.
 
+**Pacific GT 3D** (needs Cluster 3D 0.17.0)<br>[![Pacific GT 3D](previews/pacific-gt-3d.png)](previews/pacific-gt-3d.png)
+
 **Crystal Deck 3D** (needs Cluster 3D 0.15.0)<br>[![Crystal Deck 3D](previews/crystal-deck-3d.png)](previews/crystal-deck-3d.png)
 
 **Crystal 3D** (needs Cluster 3D 0.14.1)<br>[![Crystal 3D](previews/crystal-3d.png)](previews/crystal-3d.png)
@@ -25,15 +27,21 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.16.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.16.0). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.17.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.17.0). Online access uses mgu-uplink. The built-in themes also work offline.
 
-The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All fourteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
+The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All fifteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
 3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Pacific GT 3D
+
+Use Cluster 3D 0.17.0 or later. Older versions do not contain this scene and draw a round dashboard in its colors instead. A blue BMW M6 follows a coast road across the whole panel, in afternoon, sunset, moonlight, rain and fog. Doors, trunk and hood open in Park. It shares Alpine GT's steering, suspension, lamps and weather.
+
+It needs Cluster renderer 0.9.0 or later. The scene has run in the PC simulator and against the real renderer service with a stand-in for the display. Its frame rate on a car has not been measured.
 
 ## Classic Black 3D
 
@@ -70,6 +78,7 @@ Use Cluster 3D 0.13.8 or later for Alpine GT 2.4.1. The app supplies the new bod
 ```text
 catalog.json              # Generated manifest listing all themes + SHA-256 hashes
 themes/
+  pacific-gt-3d.json      # Pacific GT 3D (coast road, arc tachometer and pre-rendered light)
   crystal-deck-3d.json    # Crystal Deck 3D (path-traced glass decks, lit rev blocks, shift cube)
   crystal-3d.json         # Crystal 3D (cut-crystal rings, path-traced light, four BC views)
   alpine-gt-3d.json       # Alpine GT 3D (single chronograph, alpine pass and adaptive lighting)
