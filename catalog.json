@@ -56,6 +56,19 @@
       "previewBytes": 511449
     },
     {
+      "id": "crystal-3d",
+      "name": "Crystal 3D",
+      "author": "Cluster-3D",
+      "version": "1.0.0",
+      "description": "Eighty cut-crystal stones light up with speed and RPM on path-traced metal and lacquer. Four BC views, live reflections and a 6,000 rpm shift cue. Use Cluster 3D 0.14.1 or later.",
+      "file": "themes/crystal-3d.json",
+      "bytes": 1533,
+      "sha256": "d46f97ca88da5c86f0dff1b022db43dbc63385735a00b05ff162bf7a107e45e7",
+      "preview": "previews/crystal-3d.png",
+      "previewSha256": "82113169b1bc172bd6cae8a5c221f38bae4cb1cbd7d3682749e279f3a4b2d5e4",
+      "previewBytes": 2036294
+    },
+    {
       "id": "cyber-crimson-3d",
       "name": "Cyber Crimson 3D",
       "author": "Cluster-3D",

@@ -1,0 +1,12 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "crystal-3d",
+  "name": "Crystal 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "description": "Eighty cut-crystal stones light up with speed and RPM on path-traced metal and lacquer. Four BC views, live reflections and a 6,000 rpm shift cue. Use Cluster 3D 0.14.1 or later.",
+  "palette": {"accent": [0.35, 0.74, 1, 1], "accent2": [1, 0.6, 0.12, 1], "arcLo": [0.11, 0.58, 1, 1], "arcHi": [0.58, 0.89, 1, 1], "arcRed": [1, 0.13, 0.12, 1], "textHi": [0.95, 0.98, 1, 1], "textSub": [0.63, 0.68, 0.74, 1], "bgBase": [0, 0, 0, 1]},
+  "camera": {"fov": 28, "cx": 0, "cy": 0, "cz": 5.06, "crx": 0, "cry": 0, "crz": 0, "podTilt": 0, "miniTilt": 0, "dynamic": false},
+  "materials": {"bezelMetallic": 0.92, "bezelColor": [0.8, 0.86, 0.94, 1], "bowlColor": [0.004, 0.005, 0.007, 1], "needleColor": [0.8, 0.93, 1, 1], "redlineRpm": 6000, "maxRpm": 8000, "shiftStartRpm": 4800, "ambientSlots": ["#ff9546", "#ff9546/#eaf4ff", "#ff4612", "#ff4612/#eaf4ff", "#eff6ff", "#166aff", "#166aff/#eaf4ff", "#15ed8c", "#15ed8c/#eaf4ff", "#b355ff", "#b355ff/#eaf4ff", "#26d9ff"]},
+  "features": {"style": "crystal", "font": "sans", "needleStyle": "floating-laser", "drivelogic": "none", "road": false, "roadStyle": "cyber-curving", "roadSpeedRed": false, "podDynamicG": true, "rpmGaugeShiftFlash": true, "shiftBar": true, "miniPods": false, "miniNeedles": false, "centerBridge": false, "mEmblem": false, "bottomConsole": false, "gforceAlways": false, "activeNumeralHalo": true, "adaptiveModes": false}
+}

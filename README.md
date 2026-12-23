@@ -8,6 +8,8 @@ Anyone can create their own GitHub repository in this format and add `owner/repo
 
 Select a preview for the full 1920 × 646 image. These simulator renders use the same speed, RPM and lighting time to make the designs easy to compare.
 
+**Crystal 3D** (needs Cluster 3D 0.14.1)<br>[![Crystal 3D](previews/crystal-3d.png)](previews/crystal-3d.png)
+
 **Alpine GT 3D**<br>[![Alpine GT 3D](previews/alpine-gt-3d.png)](previews/alpine-gt-3d.png)
 
 | **BMW Monolith Hyperion 3D**<br>[![BMW Monolith Hyperion 3D](previews/bmw-hyperion-3d.png)](previews/bmw-hyperion-3d.png) | **BMW Vision Neue-M 3D**<br>[![BMW Vision Neue-M 3D](previews/bmw-vision-3d.png)](previews/bmw-vision-3d.png) |
@@ -21,13 +23,17 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 [Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.13.8 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.13.8). Online access uses mgu-uplink. The built-in themes also work offline.
 
-The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All eleven themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
+The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All twelve themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
 3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Crystal 3D
+
+Use Cluster 3D 0.14.1 or later. The app supplies the path-traced light layers and this file sets the colors and shift points. An older app shows its round layout in Crystal's colors instead. Eighty stones follow speed and RPM. The ring pulses amber at 5,300 rpm and red at 6,000. To make your own version, change `palette.arcLo`, `palette.arcHi`, `palette.accent`, `materials.redlineRpm` or `materials.shiftStartRpm` and keep `features.style` set to `crystal`.
 
 ## Alpine GT 3D
 
@@ -38,6 +44,7 @@ Use Cluster 3D 0.13.8 or later for Alpine GT 2.4.1. The app supplies the new bod
 ```text
 catalog.json              # Generated manifest listing all themes + SHA-256 hashes
 themes/
+  crystal-3d.json         # Crystal 3D (cut-crystal rings, path-traced light, four BC views)
   alpine-gt-3d.json       # Alpine GT 3D (single chronograph, alpine pass and adaptive lighting)
   cyber-crimson-3d.json   # Cyber Crimson 3D (OLED black, speed-red road, G-reactive pods, RPM shift flash)
   m-motorsport-3d.json    # M Motorsport 3D (OLED black, machined titanium pods, crimson accents)
