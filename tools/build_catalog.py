@@ -50,7 +50,7 @@ def main():
     catalog = {
         'schema': 'cluster3d-catalog-v1',
         'name': 'Cluster 3D Official Themes',
-        'description': 'BMW iDrive 7 themes. Classic Black needs Cluster 3D 0.16.0 or later, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.',
+        'description': 'BMW iDrive 7 themes. Pacific GT needs Cluster 3D 0.17.0 or later, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.',
         'themes': entries,
     }
     CATALOG_FILE.write_text(json.dumps(catalog, indent=2) + '\n', encoding='utf-8', newline='\n')
