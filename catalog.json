@@ -1,7 +1,7 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Update Cluster 3D to 0.13.8 or later for the new Alpine GT bodywork and previews.",
+  "description": "BMW iDrive 7 themes. Crystal Deck needs Cluster 3D 0.15.0 or later. Crystal needs 0.14.1 or later. Alpine GT 2.4.1 needs 0.13.8 or later.",
   "themes": [
     {
       "id": "alpine-gt-3d",
@@ -67,6 +67,19 @@
       "preview": "previews/crystal-3d.png",
       "previewSha256": "82113169b1bc172bd6cae8a5c221f38bae4cb1cbd7d3682749e279f3a4b2d5e4",
       "previewBytes": 2036294
+    },
+    {
+      "id": "crystal-deck-3d",
+      "name": "Crystal Deck 3D",
+      "author": "Raslin777",
+      "version": "1.0.0",
+      "description": "Path-traced glass decks over a night valley. Ice-blue speed slabs, eight ribbed rev blocks lit from within, a refracting shift cube and live route signs. Use Cluster 3D 0.15.0 or later.",
+      "file": "themes/crystal-deck-3d.json",
+      "bytes": 1264,
+      "sha256": "0ec8674a0bcb45cbba050ad8dcdf9e9b3d96c88f945dabeee090e984ca476f6f",
+      "preview": "previews/crystal-deck-3d.png",
+      "previewSha256": "e148d2e8930c32d7e368d84bdcc550066fc20cc3d0dfa98e2831101eb7d8c9a2",
+      "previewBytes": 1742702
     },
     {
       "id": "cyber-crimson-3d",
