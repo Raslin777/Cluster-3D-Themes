@@ -14,6 +14,8 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 **Alpine GT 3D**<br>[![Alpine GT 3D](previews/alpine-gt-3d.png)](previews/alpine-gt-3d.png)
 
+**Classic Black 3D** (needs Cluster 3D 0.16.0)<br>[![Classic Black 3D](previews/classic-black-3d.png)](previews/classic-black-3d.png)
+
 | **BMW Monolith Hyperion 3D**<br>[![BMW Monolith Hyperion 3D](previews/bmw-hyperion-3d.png)](previews/bmw-hyperion-3d.png) | **BMW Vision Neue-M 3D**<br>[![BMW Vision Neue-M 3D](previews/bmw-vision-3d.png)](previews/bmw-vision-3d.png) |
 |:---:|:---:|
 | **Corsa Red 3D**<br>[![Corsa Red 3D](previews/corsa-red-3d.png)](previews/corsa-red-3d.png) | **Cyber Crimson 3D**<br>[![Cyber Crimson 3D](previews/cyber-crimson-3d.png)](previews/cyber-crimson-3d.png) |
@@ -23,15 +25,23 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.13.8 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.13.8). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.16.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.16.0). Online access uses mgu-uplink. The built-in themes also work offline.
 
-The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All thirteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
+The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All fourteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
 3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Classic Black 3D
+
+Use Cluster 3D 0.16.0 or later. Older versions do not know this dashboard and show their round layout instead.
+
+A photorealistic analog cluster with no road or car. The speedometer and tachometer sit in satin chrome rings with inset fuel and oil temperature gauges. The center screen shows drive mode, speed, gear, outside temperature, clock, range and odometer. The BC stalk cycles through Performance, Vitals, Trip & Fuel and G-Force. Eight shift lights fill from 4,800 rpm and flash red at 6,000, 2.5 times a second. The dials change with the car's units: 180 mph and °F or 280 km/h and °C.
+
+The metal, leather and print are baked images supplied by the app. The theme file sets the needle color, screen colors and shift points. The printed red zone always starts at 6,000 rpm, so keep `materials.redlineRpm` there unless you accept the mismatch.
 
 ## Crystal Deck 3D
 
@@ -63,6 +73,7 @@ themes/
   crystal-deck-3d.json    # Crystal Deck 3D (path-traced glass decks, lit rev blocks, shift cube)
   crystal-3d.json         # Crystal 3D (cut-crystal rings, path-traced light, four BC views)
   alpine-gt-3d.json       # Alpine GT 3D (single chronograph, alpine pass and adaptive lighting)
+  classic-black-3d.json   # Classic Black 3D (photorealistic analog dials and center screen)
   cyber-crimson-3d.json   # Cyber Crimson 3D (OLED black, speed-red road, G-reactive pods, RPM shift flash)
   m-motorsport-3d.json    # M Motorsport 3D (OLED black, machined titanium pods, crimson accents)
   cyber-cyan-3d.json      # Cyber Cyan 3D (OLED black, dynamic G-force pods & camera)

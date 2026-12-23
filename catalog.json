@@ -1,7 +1,7 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Crystal Deck needs Cluster 3D 0.15.0 or later. Crystal needs 0.14.1 or later. Alpine GT 2.4.1 needs 0.13.8 or later.",
+  "description": "BMW iDrive 7 themes. Classic Black needs Cluster 3D 0.16.0 or later, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
   "themes": [
     {
       "id": "alpine-gt-3d",
@@ -41,6 +41,19 @@
       "preview": "previews/bmw-vision-3d.png",
       "previewSha256": "e86e1685d037a54af2862ad1ea260376b1d8adadd2df7827b5a309e4b245610a",
       "previewBytes": 888203
+    },
+    {
+      "id": "classic-black-3d",
+      "name": "Classic Black 3D",
+      "author": "Cluster-3D",
+      "version": "1.0.0",
+      "description": "Photorealistic analog cluster. Satin chrome speedometer and tachometer, inset fuel and oil gauges, center screen with four BC views and eight shift lights. Use Cluster 3D 0.16.0 or later.",
+      "file": "themes/classic-black-3d.json",
+      "bytes": 1373,
+      "sha256": "0d4b581ee48412bc0272ff64806e093fdd5fa31a62dbfd7b988cdad74c0f0419",
+      "preview": "previews/classic-black-3d.png",
+      "previewSha256": "a1b9f07c853ec46a097fdf4990539200926b7c7653e4f89632ecc90e1b7e98c7",
+      "previewBytes": 1614235
     },
     {
       "id": "corsa-red-3d",
