@@ -10,6 +10,8 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 **Pacific GT 3D** (needs Cluster 3D 0.17.0)<br>[![Pacific GT 3D](previews/pacific-gt-3d.png)](previews/pacific-gt-3d.png)
 
+**Crystal Deck Nav** (needs Cluster 3D 0.18.0)<br>[![Crystal Deck Nav](previews/crystal-deck-nav.png)](previews/crystal-deck-nav.png)
+
 **Crystal Deck 3D** (needs Cluster 3D 0.15.0)<br>[![Crystal Deck 3D](previews/crystal-deck-3d.png)](previews/crystal-deck-3d.png)
 
 **Crystal 3D** (needs Cluster 3D 0.14.1)<br>[![Crystal 3D](previews/crystal-3d.png)](previews/crystal-3d.png)
@@ -27,9 +29,9 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.17.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.17.0). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.18.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.18.0). Online access uses mgu-uplink. The built-in themes also work offline.
 
-The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All fifteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
+The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All sixteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
@@ -50,6 +52,14 @@ Use Cluster 3D 0.16.0 or later. Older versions do not know this dashboard and sh
 A photorealistic analog cluster with no road or car. The speedometer and tachometer sit in satin chrome rings with inset fuel and oil temperature gauges. The center screen shows drive mode, speed, gear, outside temperature, clock, range and odometer. The BC stalk cycles through Performance, Vitals, Trip & Fuel and G-Force. Eight shift lights fill from 4,800 rpm and flash red at 6,000, 2.5 times a second. The dials change with the car's units: 180 mph and °F or 280 km/h and °C.
 
 The metal, leather and print are baked images supplied by the app. The theme file sets the needle color, screen colors and shift points. The printed red zone always starts at 6,000 rpm, so keep `materials.redlineRpm` there unless you accept the mismatch.
+
+## Crystal Deck Nav
+
+Use Cluster 3D 0.18.0 or later. Older versions do not have this layout and would show a round-dial fallback.
+
+Crystal Deck's glass and gauges over a live map. The roads round the car come from OpenStreetMap and are saved on the head unit. Turn on **Settings → Nav map → Download** in the app to get them. While BMW's own navigation guides, the way ahead is blue. The street you are on stands below the car. It has not run on a car yet.
+
+Map data (c) OpenStreetMap contributors, ODbL.
 
 ## Crystal Deck 3D
 
@@ -79,6 +89,7 @@ Use Cluster 3D 0.13.8 or later for Alpine GT 2.4.1. The app supplies the new bod
 catalog.json              # Generated manifest listing all themes + SHA-256 hashes
 themes/
   pacific-gt-3d.json      # Pacific GT 3D (coast road, arc tachometer and pre-rendered light)
+  crystal-deck-nav.json   # Crystal Deck Nav (the glass decks over a live map)
   crystal-deck-3d.json    # Crystal Deck 3D (path-traced glass decks, lit rev blocks, shift cube)
   crystal-3d.json         # Crystal 3D (cut-crystal rings, path-traced light, four BC views)
   alpine-gt-3d.json       # Alpine GT 3D (single chronograph, alpine pass and adaptive lighting)
