@@ -1,7 +1,7 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Pacific GT needs Cluster 3D 0.17.0 or later, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
+  "description": "BMW iDrive 7 themes. Crystal Deck Nav needs Cluster 3D 0.18.0 or later, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
   "themes": [
     {
       "id": "alpine-gt-3d",
@@ -93,6 +93,19 @@
       "preview": "previews/crystal-deck-3d.png",
       "previewSha256": "e148d2e8930c32d7e368d84bdcc550066fc20cc3d0dfa98e2831101eb7d8c9a2",
       "previewBytes": 1742702
+    },
+    {
+      "id": "crystal-deck-nav",
+      "name": "Crystal Deck Nav",
+      "author": "Raslin777",
+      "version": "1.0.0",
+      "description": "Crystal Deck's glass over a live map. Real roads round the car, BMW's route ahead in blue, the street you are on and the next exit. Use Cluster 3D 0.18.0 or later.",
+      "file": "themes/crystal-deck-nav.json",
+      "bytes": 1248,
+      "sha256": "eec8a31312e8bb3d48226f64012430db6672360291ccdf0ff6085011fbe58eaa",
+      "preview": "previews/crystal-deck-nav.png",
+      "previewSha256": "f206f22156ba1c980d9bf3d12bc110e784b0fe4713994780899e1cfc690ab73b",
+      "previewBytes": 1226498
     },
     {
       "id": "cyber-crimson-3d",
