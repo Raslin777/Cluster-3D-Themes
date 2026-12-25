@@ -1,0 +1,20 @@
+{
+  "schema": "cluster3d-theme-v1",
+  "id": "grand-touring-3d",
+  "name": "Grand Touring 3D",
+  "author": "Cluster-3D",
+  "version": "1.0.0",
+  "needs": "0.19.0",
+  "description": "Three round dials in brushed metal and stitched leather. Backlit scales dim at night and light up as a 6,000 rpm shift cue. Four BC views. Use Cluster 3D 0.19.0 or later.",
+  "palette": {"accent": [1, 0.6, 0.24, 1], "accent2": [1, 0.905, 0.77, 1], "arcLo": [1, 0.8, 0.5, 1], "arcHi": [1, 0.945, 0.85, 1], "arcRed": [1, 0.32, 0.22, 1], "textHi": [1, 0.955, 0.88, 1], "textSub": [0.73, 0.635, 0.505, 1], "bgBase": [0, 0, 0, 1]},
+  "camera": {"fov": 28, "cx": 0, "cy": 0, "cz": 5.06, "crx": 0, "cry": 0, "crz": 0, "podTilt": 0, "miniTilt": 0, "dynamic": false},
+  "materials": {"bezelMetallic": 1, "bezelColor": [0.88, 0.87, 0.85, 1], "bowlColor": [0.135, 0.13, 0.13, 1], "needleColor": [0.95, 0.9, 0.8, 1], "redlineRpm": 6000, "maxRpm": 8000, "shiftStartRpm": 4800},
+  "features": {"style": "grand-touring", "font": "jost", "needleStyle": "m5-hub", "drivelogic": "none", "road": false, "roadStyle": "oem-bridge", "roadSpeedRed": false, "podDynamicG": false, "rpmGaugeShiftFlash": true, "shiftBar": true, "miniPods": false, "miniNeedles": true, "centerBridge": false, "mEmblem": false, "bottomConsole": false, "gforceAlways": false, "activeNumeralHalo": false, "adaptiveModes": true},
+  "assets": [
+    {"name": "touring_mph", "file": "packs/grand-touring-3d/touring_mph.wad", "bytes": 551083, "sha256": "32045989aeed9de05d3963f3d321cd31bff6ef3db425c64ee81fb14911492c40"},
+    {"name": "touring_kmh", "file": "packs/grand-touring-3d/touring_kmh.wad", "bytes": 90246, "sha256": "bac926df5e57508c6dcdfbce376c2b73a54585191f413479ad2e797b8c49e300"},
+    {"name": "font_jost", "file": "packs/grand-touring-3d/font_jost.wad", "bytes": 143307, "sha256": "7220c54dc160bf2ce4ee3773952bb8256fcf900db92e2799fb0681b6b0746239"},
+    {"name": "preview_456", "file": "packs/grand-touring-3d/preview_456.wad", "bytes": 127370, "sha256": "e3ae5afe09e83e4a7bcb85ddc9193b27e3f87e20ab51dbef5e4b6ee41fb55b13"},
+    {"name": "preview_960", "file": "packs/grand-touring-3d/preview_960.wad", "bytes": 522637, "sha256": "243c7b10565e0b09b02f0ceccf0154331185f6492380237250cd03eef120902c"}
+  ]
+}

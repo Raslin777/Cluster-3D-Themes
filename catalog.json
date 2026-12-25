@@ -1,7 +1,7 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Crystal Deck Nav needs Cluster 3D 0.18.0 or later, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
+  "description": "BMW iDrive 7 themes. Grand Touring is a download for Cluster 3D 0.19.0 or later. Crystal Deck Nav needs Cluster 3D 0.18.0 or later, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
   "themes": [
     {
       "id": "alpine-gt-3d",
@@ -210,6 +210,55 @@
       "preview": "previews/pacific-gt-3d.png",
       "previewSha256": "bdf21004711f3f64afd1ec748984ddcf4512123cf23f9e03f293349602b39c94",
       "previewBytes": 2398651
+    }
+  ],
+  "packs": [
+    {
+      "id": "grand-touring-3d",
+      "name": "Grand Touring 3D",
+      "author": "Cluster-3D",
+      "version": "1.0.0",
+      "description": "Three round dials in brushed metal and stitched leather. Backlit scales dim at night and light up as a 6,000 rpm shift cue. Four BC views. Use Cluster 3D 0.19.0 or later.",
+      "file": "packs/grand-touring-3d.json",
+      "bytes": 2247,
+      "sha256": "18719e76ef9c77859c6001d61202b790d8c0d0000645f22bea6a861003ffdd84",
+      "preview": "previews/grand-touring-3d.png",
+      "previewSha256": "7be4e713749ec5893f4cabc0b85f094dcd09a2bc5d9ea60d3aa7ecbcfef1662d",
+      "previewBytes": 1433530,
+      "style": "grand-touring",
+      "needs": "0.19.0",
+      "assets": [
+        {
+          "name": "touring_mph",
+          "file": "packs/grand-touring-3d/touring_mph.wad",
+          "bytes": 551083,
+          "sha256": "32045989aeed9de05d3963f3d321cd31bff6ef3db425c64ee81fb14911492c40"
+        },
+        {
+          "name": "touring_kmh",
+          "file": "packs/grand-touring-3d/touring_kmh.wad",
+          "bytes": 90246,
+          "sha256": "bac926df5e57508c6dcdfbce376c2b73a54585191f413479ad2e797b8c49e300"
+        },
+        {
+          "name": "font_jost",
+          "file": "packs/grand-touring-3d/font_jost.wad",
+          "bytes": 143307,
+          "sha256": "7220c54dc160bf2ce4ee3773952bb8256fcf900db92e2799fb0681b6b0746239"
+        },
+        {
+          "name": "preview_456",
+          "file": "packs/grand-touring-3d/preview_456.wad",
+          "bytes": 127370,
+          "sha256": "e3ae5afe09e83e4a7bcb85ddc9193b27e3f87e20ab51dbef5e4b6ee41fb55b13"
+        },
+        {
+          "name": "preview_960",
+          "file": "packs/grand-touring-3d/preview_960.wad",
+          "bytes": 522637,
+          "sha256": "243c7b10565e0b09b02f0ceccf0154331185f6492380237250cd03eef120902c"
+        }
+      ]
     }
   ]
 }

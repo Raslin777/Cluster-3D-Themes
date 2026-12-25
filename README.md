@@ -8,6 +8,8 @@ Anyone can create their own GitHub repository in this format and add `owner/repo
 
 Select a preview for the full 1920 × 646 image. These simulator renders use the same speed, RPM and lighting time to make the designs easy to compare.
 
+**Grand Touring 3D** (download only, needs Cluster 3D 0.19.0)<br>[![Grand Touring 3D](previews/grand-touring-3d.png)](previews/grand-touring-3d.png)
+
 **Pacific GT 3D** (needs Cluster 3D 0.17.0)<br>[![Pacific GT 3D](previews/pacific-gt-3d.png)](previews/pacific-gt-3d.png)
 
 **Crystal Deck Nav** (needs Cluster 3D 0.18.0)<br>[![Crystal Deck Nav](previews/crystal-deck-nav.png)](previews/crystal-deck-nav.png)
@@ -29,7 +31,7 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 ## Connect on iDrive
 
-[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.18.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.18.0). Online access uses mgu-uplink. The built-in themes also work offline.
+[Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.19.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.19.0). Online access uses mgu-uplink. The built-in themes also work offline, and so does Grand Touring once it is installed.
 
 The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All sixteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
@@ -38,6 +40,18 @@ The app divides larger dashboards into two layers to respect the limit of 16 par
 3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Grand Touring 3D
+
+A download only: it is not part of the app. In **Themes → Online**, tap **INSTALL** on its card. That fetches about 1.4 MB, previews included, and applies the theme. It then works offline. **DEL** removes it with its pictures.
+
+It needs Cluster 3D 0.19.0 or later, which can draw this kind of theme. Older versions do not list it.
+
+Three round instruments sit in brushed metal and stitched leather. The left dial shows speed with clock, outside temperature and odometer. The tachometer surrounds the digital speed, gear, drive mode and telltales. The right dial has fuel and coolant pointers around the BC display with Performance, Vitals, Trip & Fuel and G-Force. The housing dims at night while the scales stay lit. The collar around the center display fills with amber from 4,800 rpm and turns red at 6,000. Use `materials.shiftStartRpm` and `materials.redlineRpm` to move the cue. The printed red zone stays at 6,000 rpm.
+
+It has run in the PC simulator and against the real renderer service with a stand-in for the display. **It has not been verified on a car.** Apply it for the first time in Park and watch the cluster and HUD for a minute.
+
+The lettering is Jost, under the SIL Open Font License 1.1 (`LICENSES/OFL-1.1-Jost.txt`).
 
 ## Pacific GT 3D
 
@@ -99,8 +113,12 @@ themes/
   cyber-cyan-3d.json      # Cyber Cyan 3D (OLED black, dynamic G-force pods & camera)
   corsa-red-3d.json       # Corsa Red 3D (OLED black, deep 22-degree tilted track pods)
   gt-emerald-3d.json      # GT Emerald 3D (OLED black, champagne-titanium + racing green)
+packs/
+  grand-touring-3d.json   # Grand Touring 3D, a theme with its own pictures
+  grand-touring-3d/       # Its dial pictures, lettering and previews
 tools/
-  build_catalog.py        # Validates themes/*.json and regenerates catalog.json
+  build_catalog.py        # Validates themes and packs and regenerates catalog.json
+  grand-touring/          # The Blender scene and tools that made its pictures
 ```
 
 ## Creating & Publishing Your Own Theme Repo
