@@ -1,7 +1,7 @@
 {
   "schema": "cluster3d-catalog-v1",
   "name": "Cluster 3D Official Themes",
-  "description": "BMW iDrive 7 themes. Grand Touring is a download for Cluster 3D 0.19.0 or later. Crystal Deck Nav needs Cluster 3D 0.18.0 or later, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
+  "description": "BMW iDrive 7 themes. Grand Touring is a download for Cluster 3D 0.19.0 or later. Chicane Pro needs Cluster 3D 0.22.0 or later, Crystal Deck Nav 0.18.0, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.",
   "themes": [
     {
       "id": "alpine-gt-3d",
@@ -41,6 +41,19 @@
       "preview": "previews/bmw-vision-3d.png",
       "previewSha256": "e86e1685d037a54af2862ad1ea260376b1d8adadd2df7827b5a309e4b245610a",
       "previewBytes": 888203
+    },
+    {
+      "id": "chicane-pro-3d",
+      "name": "Chicane Pro 3D",
+      "author": "Cluster-3D",
+      "version": "1.0.0",
+      "description": "Two open hexagons, blue for speed and red for revs, after the M view of BMW's curved display. Gear beside the revs, fuel and oil gauges, shift lights in Sport. Use Cluster 3D 0.22.0 or later.",
+      "file": "themes/chicane-pro-3d.json",
+      "bytes": 1348,
+      "sha256": "c4ddde41ba98837c82e73b7357ca1d56ca7b65e3bbdb4fac5cadc4e2f954f44c",
+      "preview": "previews/chicane-pro-3d.png",
+      "previewSha256": "bb481629959978bfaf1ed27887b985f7a52ee0ce71bdab53f9ec80157cf789f7",
+      "previewBytes": 188199
     },
     {
       "id": "classic-black-3d",

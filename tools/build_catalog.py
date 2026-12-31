@@ -84,7 +84,7 @@ def main():
     catalog = {
         'schema': 'cluster3d-catalog-v1',
         'name': 'Cluster 3D Official Themes',
-        'description': 'BMW iDrive 7 themes. Grand Touring is a download for Cluster 3D 0.19.0 or later. Crystal Deck Nav needs Cluster 3D 0.18.0 or later, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.',
+        'description': 'BMW iDrive 7 themes. Grand Touring is a download for Cluster 3D 0.19.0 or later. Chicane Pro needs Cluster 3D 0.22.0 or later, Crystal Deck Nav 0.18.0, Pacific GT 0.17.0, Classic Black 0.16.0, Crystal Deck 0.15.0, Crystal 0.14.1 and Alpine GT 2.4.1 needs 0.13.8.',
         'themes': entries,
         'packs': packs,
     }
