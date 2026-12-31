@@ -8,6 +8,8 @@ Anyone can create their own GitHub repository in this format and add `owner/repo
 
 Select a preview for the full 1920 × 646 image. These simulator renders use the same speed, RPM and lighting time to make the designs easy to compare.
 
+**Chicane Pro 3D** (needs Cluster 3D 0.22.0)<br>[![Chicane Pro 3D](previews/chicane-pro-3d.png)](previews/chicane-pro-3d.png)
+
 **Grand Touring 3D** (download only, needs Cluster 3D 0.19.0)<br>[![Grand Touring 3D](previews/grand-touring-3d.png)](previews/grand-touring-3d.png)
 
 **Pacific GT 3D** (needs Cluster 3D 0.17.0)<br>[![Pacific GT 3D](previews/pacific-gt-3d.png)](previews/pacific-gt-3d.png)
@@ -33,13 +35,28 @@ Select a preview for the full 1920 × 646 image. These simulator renders use the
 
 [Cluster 3D](https://github.com/Raslin777/mgu-private-apps/tree/main/projects/Cluster-3D) version 0.19.0 includes this repository by default. Install the app from [MGU Store Releases](https://github.com/Raslin777/mgu-private-apps/releases/tag/cluster-3d-v0.19.0). Online access uses mgu-uplink. The built-in themes also work offline, and so does Grand Touring once it is installed.
 
-The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All sixteen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
+The app divides larger dashboards into two layers to respect the limit of 16 parts per mesh. All seventeen themes use the app renderer, so you can keep existing downloads. While parked, swipe left or up for the next page and right or down for the previous page. You can also turn the iDrive controller to a page button and press it.
 
 1. While parked, open **Repos** and check for **Raslin777/Cluster-3D-Themes**. Tap **Refresh All Now** to check immediately.
 2. Open **Themes → Online** and tap any image for a larger preview. **INSTALL** downloads and applies the theme.
 3. To remove a download, open **Themes → In car**, apply a different theme and tap **DEL** on the downloaded card. The built-in copy reappears if it has the same ID.
 
 [View the illustrated theme guide](https://github.com/Raslin777/mgu-private-apps/blob/main/projects/Cluster-3D/previews/theme-guide/poster.png)
+
+## Chicane Pro 3D
+
+Use Cluster 3D 0.22.0 or later. Older versions do not know this dashboard and show their round layout in its colors instead.
+
+Two open hexagons, after the iDrive 8 display in current M cars. The left one shows speed in blue with a fuel gauge, the right one gear and revs in red with oil temperature. The figures beside the pointers light up.
+
+- **BC button.** Performance, Vitals, Trip, G-Force, Map and Assisted Driving. The map uses the app's **Nav map** setting and shows BMW's route. The driving view shows the lanes and road users the car reports.
+- **Sport and Track.** The red hexagon straightens into a leaning rev bar with a large gear. Two rows of shift lights fill from 4,800 rpm and flash red at 6,000. The BC button changes between tires, G-force and engine readings.
+
+The scales change with the car's units: 200 mph and °F or 320 km/h and °C.
+
+Every line is drawn on the panel's own pixels, so nothing is scaled or compressed. `palette.accent` and `arcHi` color the speed side, `accent2` and `arcRed` the revs. All artwork was drawn for this theme and it contains no BMW files or fonts. The outlined M mark at the bottom left is a trademark of BMW AG. Set `features.mEmblem` to `false` to leave it out.
+
+It has run in the PC simulator and against the real renderer service with a stand-in for the display. **It has not been verified on a car.** Apply it for the first time in Park.
 
 ## Grand Touring 3D
 
@@ -102,6 +119,7 @@ Use Cluster 3D 0.13.8 or later for Alpine GT 2.4.1. The app supplies the new bod
 ```text
 catalog.json              # Generated manifest listing all themes + SHA-256 hashes
 themes/
+  chicane-pro-3d.json     # Chicane Pro 3D (blue speed and red rev hexagons, live map, driving view, M view in Sport)
   pacific-gt-3d.json      # Pacific GT 3D (coast road, arc tachometer and pre-rendered light)
   crystal-deck-nav.json   # Crystal Deck Nav (the glass decks over a live map)
   crystal-deck-3d.json    # Crystal Deck 3D (path-traced glass decks, lit rev blocks, shift cube)
