@@ -47,7 +47,12 @@ The app divides larger dashboards into two layers to respect the limit of 16 par
 
 Use Cluster 3D 0.22.0 or later. Older versions do not know this dashboard and show their round layout in its colors instead.
 
-Two open hexagons, after the M view of the iDrive 8 display in current M cars. The left one shows speed in blue with a fuel gauge, the right one gear and revs in red with oil temperature. The figures beside the pointers light up. In Sport and Track modes two rows of shift lights fill from 4,800 rpm and flash red at 6,000. The BC stalk cycles through Performance, Vitals, Trip and G-Force. The scales change with the car's units: 200 mph and °F or 320 km/h and °C.
+Two open hexagons, after the iDrive 8 display in current M cars. The left one shows speed in blue with a fuel gauge, the right one gear and revs in red with oil temperature. The figures beside the pointers light up.
+
+- **BC button.** Performance, Vitals, Trip, G-Force, Map and Assisted Driving. The map uses the app's **Nav map** setting and shows BMW's route. The driving view shows the lanes and road users the car reports.
+- **Sport and Track.** The red hexagon straightens into a leaning rev bar with a large gear. Two rows of shift lights fill from 4,800 rpm and flash red at 6,000. The BC button changes between tires, G-force and engine readings.
+
+The scales change with the car's units: 200 mph and °F or 320 km/h and °C.
 
 Every line is drawn on the panel's own pixels, so nothing is scaled or compressed. `palette.accent` and `arcHi` color the speed side, `accent2` and `arcRed` the revs. All artwork was drawn for this theme and it contains no BMW files or fonts. The outlined M mark at the bottom left is a trademark of BMW AG. Set `features.mEmblem` to `false` to leave it out.
 
@@ -114,7 +119,7 @@ Use Cluster 3D 0.13.8 or later for Alpine GT 2.4.1. The app supplies the new bod
 ```text
 catalog.json              # Generated manifest listing all themes + SHA-256 hashes
 themes/
-  chicane-pro-3d.json     # Chicane Pro 3D (blue speed and red rev hexagons, shift lights, four BC views)
+  chicane-pro-3d.json     # Chicane Pro 3D (blue speed and red rev hexagons, live map, driving view, M view in Sport)
   pacific-gt-3d.json      # Pacific GT 3D (coast road, arc tachometer and pre-rendered light)
   crystal-deck-nav.json   # Crystal Deck Nav (the glass decks over a live map)
   crystal-deck-3d.json    # Crystal Deck 3D (path-traced glass decks, lit rev blocks, shift cube)

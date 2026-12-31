@@ -47,13 +47,13 @@
       "name": "Chicane Pro 3D",
       "author": "Cluster-3D",
       "version": "1.0.0",
-      "description": "Two open hexagons, blue for speed and red for revs, after the M view of BMW's curved display. Gear beside the revs, fuel and oil gauges, shift lights in Sport. Use Cluster 3D 0.22.0 or later.",
+      "description": "Two open hexagons, blue for speed and red for revs, after BMW's curved display. Live map and assisted driving view on the BC button, and an M view with shift lights and tires in Sport. Use Cluster 3D 0.22.0 or later.",
       "file": "themes/chicane-pro-3d.json",
-      "bytes": 1348,
-      "sha256": "c4ddde41ba98837c82e73b7357ca1d56ca7b65e3bbdb4fac5cadc4e2f954f44c",
+      "bytes": 1373,
+      "sha256": "fdbab72a918a223f63bccc9434ada6d968fe6829a3fe048789b11d3799182204",
       "preview": "previews/chicane-pro-3d.png",
-      "previewSha256": "bb481629959978bfaf1ed27887b985f7a52ee0ce71bdab53f9ec80157cf789f7",
-      "previewBytes": 188199
+      "previewSha256": "306c7a157b901ffb99562c2b6878afed859eb4e393d1cc21109ac56c68c3c0fc",
+      "previewBytes": 189267
     },
     {
       "id": "classic-black-3d",
